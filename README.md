@@ -5,7 +5,7 @@ Drop in your data archive export, see what LinkedIn actually thinks you're
 credible for, catch the topic tags it got wrong, and decide what to publish
 next — without a backend, an account, or a single byte leaving your browser.
 
-**Live demo:** https://craftypixeldesigns.github.io/linkedin-credibility-decoder/
+**Live demo:** https://carriemplay.github.io/linkedin-credibility-decoder/
 
 Built by [Carrie Mah](https://carriemdesigns.com) — Staff Product Designer &
 Design Manager.
@@ -67,7 +67,7 @@ which is what you want if you plan to diff exports over time. See
 No build step, no dependencies:
 
 ```bash
-git clone https://github.com/craftypixeldesigns/linkedin-credibility-decoder.git
+git clone https://github.com/carriemplay/linkedin-credibility-decoder.git
 cd linkedin-credibility-decoder
 python3 -m http.server 8000
 # then open http://localhost:8000
